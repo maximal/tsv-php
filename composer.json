@@ -1,0 +1,34 @@
+{
+	"name": "maximal/tsv",
+	"description": "Library for working with the tab-separated values format (TSV).",
+	"license": "MIT",
+	"authors": [
+		{
+			"name": "maximal",
+			"email": "almaximal@ya.ru"
+		}
+	],
+	"keywords": [
+		"tsv",
+		"tab-separated values",
+		"library"
+	],
+	"require": {
+		"php": ">=8.0"
+	},
+	"require-dev": {
+	},
+	"minimum-stability": "stable",
+	"prefer-stable": true,
+	"autoload": {
+		"psr-4": {
+			"Maximal\\Tsv\\": "src/"
+		}
+	},
+	"config": {
+		"optimize-autoloader": true,
+		"classmap-authoritative": true,
+		"preferred-install": "dist",
+		"sort-packages": true
+	}
+}
